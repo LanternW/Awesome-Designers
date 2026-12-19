@@ -503,6 +503,7 @@ These services provide free access to at least some of their listed material. â€
 
 ## Motion and Interactive Design
 
+- [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) â€” local, MIT-licensed toolkit for assembling footage, adding captions, and rendering videos through a coding agent.
 
 ## Learning and Tutorials
 
